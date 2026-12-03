@@ -1,0 +1,7 @@
+Model: Systran/faster-whisper-base
+Revision: ebe41f70d5b6dfa9166e2c581c45c9c0cfc57b66
+Language coverage: multilingual; includes Russian and English
+License: MIT; see ../LICENSE-MIT.txt
+model.bin SHA-256: d01c3014881c9c6f3133c182f3d2887eb6ca1c789a7538c5c007196857a0a6a9
+Source: https://huggingface.co/Systran/faster-whisper-
+base

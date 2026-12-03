@@ -1,0 +1,36 @@
+file,origin,status,notes
+inspect_iso9660.py,local PoP lab,ready_with_cli,Read-only ISO tree inventory; inspect help before use
+extract_iso9660.py,local PoP lab,needs_input_manifest,Extracts requested files; output must be a new analysis folder
+inspect_sfo.py,local PoP lab,ready_with_cli,Reads PARAM.SFO
+parse_ps2_fat_big.py,local PoP lab,ready_with_cli,Parses PS2 FAT/BIG metadata
+extract_ps2_fat_entries.py,local PoP lab,needs_input_manifest,Extract only explicit entries into a new directory
+extract_all_ps2_fat_entries.py,local PoP lab,needs_input_manifest,Requires prepared manifest and new output directory
+compare_jade_bf.py,local PoP lab,game_specific,Requires Jade BF-compatible input and its bf_lab dependency
+build_jade_localization_resource_map.py,local PoP lab,game_specific,Uses PoP SOT archive paths in source
+extract_jade_locale_string_candidates.py,local PoP lab,game_specific,Uses PoP resource map conventions
+decode_ps2_transliteration.py,local PoP lab,ready_library,PoP SOT transliteration mapping only
+encode_cyrillic_text.py,local PoP lab,ready_library,Requires the associated PoP glyph-code map
+patch_locale_string.py,local PoP lab,game_specific,PoP Jade resource layout
+build_sot_text_patch_v2_cyrillic.py,local PoP lab,reference_only,Hard-coded project paths and baseline assumptions; do not run as-is
+build_cyrillic_font_atlas.py,local PoP lab,reference_only,PoP SOT atlas key and source paths
+design_cyrillic_glyph_codes.py,local PoP lab,ready_library,Requires PS3 FONTDESC table from the source lab
+inspect_gear_archive.py,local PoP lab,game_specific,GEAR index reader for PoP archive variant
+gear_bigfile_writer.py,local PoP lab,game_specific,Writer tested for GEAR structure; no audio encoding
+decode_ps3_sound_segments.py,local PoP lab,needs_external_decoder,Requires DecUbiSnd and compatible payload layout
+extract_bink_audio_track.py,local PoP lab,needs_paths,Uses local video analysis paths and tools
+localize_trilogy_cinematic_binks.py,local PoP lab,reference_only,PoP paths, stream conventions and RADTools required
+strip_foreign_cinematic_tracks.py,local PoP lab,reference_only,Use only on a copied and identified cinematic
+verify_bink_mix.py,local PoP lab,ready_with_cli,Validates Bink stream/duration metadata after mix
+verify_localized_cinematic_copies.py,local PoP lab,needs_paths,Expects old staging-tree layout
+verify_sot_only_iso.py,local PoP lab,reference_only,Checks the project's SOT trial ISO layout
+probe_bink_language_tracks.py,local PoP lab,needs_external_tools,Uses RADTools for Bink stream metadata
+classify_bink_tracks.py,local PoP lab,game_specific,Language labels are PoP-probe results and require human confirmation
+prepare_ps2_russian_cinematics.py,local PoP lab,reference_only,Expects project-specific PS2 cinematic extraction paths
+transcribe_audio_language.py,local PoP lab,needs_asr_dependency,Requires configured ASR package and language model
+transcribe_cinematic_fulltracks.py,local PoP lab,needs_asr_dependency,Requires configured ASR package and language model
+transcribe_ps3_sound_segments.py,local PoP lab,needs_asr_dependency,Requires configured ASR package and language model
+translate_ps2_russian_audio.py,local PoP lab,needs_translation_dependency,Requires translation runtime/model and project-specific transcript paths
+encode_ubi_v5_ima.py,local PoP lab,game_specific,Ubisoft V5 mono IMA-ADPCM payload encoder; validate headers and duration
+patch_sb6_v5_segment.py,local PoP lab,game_specific,Patch one identified SB6 segment only after event mapping
+verify_gear_audio_trial.py,local PoP lab,game_specific,Validates a PoP GEAR audio trial and expected source hashes
+verify_iso_tree.py,local PoP lab,ready_with_manifest,Compares extracted tree to an ISO manifest

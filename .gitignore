@@ -1,0 +1,87 @@
+# Game dumps and derived media: never commit copyrighted or multi-GB payloads.
+Исходники/Оригинальная_игра/**
+Исходники/Донор_локализации/**
+Исходники/Дополнительные_источники/**
+Исходники/**/*.iso
+Исходники/**/*.ISO
+Исходники/**/*.pkg
+Исходники/**/*.PKG
+Исходники/**/*.7z
+Исходники/**/*.rar
+Исходники/**/*.zip
+Исходники/**/*.wav
+Исходники/**/*.bik
+Исходники/**/*.bink
+Исходники/**/*.int
+Исходники/**/*.bf
+Исходники/**/*.big
+Исходники/**/*.fat
+Исходники/**/*.sb1
+Исходники/**/*.sb6
+Исходники/**/*.self
+Исходники/**/*.elf
+Исходники/**/*.bin
+Исходники/**/*.psarc
+Исходники/**/*.dds
+Исходники/**/*.png
+Исходники/**/*.jpg
+Исходники/**/*.mp4
+Исходники/**/*.mkv
+Исходники/**/*.mp3
+Исходники/**/*.flac
+Исходники/**/*.onnx
+Исходники/**/*.pt
+Исходники/**/*.model
+Исходники/**/*.tar.bz2
+
+# Generated bulk media and transient results stay outside Git. Small reviewed
+# CSV/JSON/Markdown reports under Анализ/файлы may be committed deliberately.
+Анализ/**/файлы/**/*.wav
+Анализ/**/файлы/**/*.WAV
+Анализ/**/файлы/**/*.bik
+Анализ/**/файлы/**/*.int
+Анализ/**/файлы/**/*.bf
+Анализ/**/файлы/**/*.sb1
+Анализ/**/файлы/**/*.sb6
+Анализ/**/файлы/**/*.dds
+Анализ/**/файлы/**/*.png
+Анализ/**/файлы/**/*.onnx
+Анализ/**/файлы/**/*.pt
+Анализ/**/файлы/**/*.model
+Анализ/**/файлы/**/*.tmp
+Анализ/**/tmp/**
+Анализ/**/cache/**
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+*.log.tmp
+*.part
+*.building
+
+# Local runtime/configuration state.
+.env
+local_config.json
+
+# Tool payloads are delivered beside the prototype but tracked by hash manifest.
+Инструменты/external/**
+!Инструменты/external/.keep
+
+# ASR weights and payload files are included in the handoff folder, not Git.
+Инструменты/asr_models/**
+!Инструменты/asr_models/**/
+!Инструменты/asr_models/README.md
+!Инструменты/asr_models/ASR_MODELS.csv
+!Инструменты/asr_models/LICENSE-MIT.txt
+!Инструменты/asr_models/**/README.md
+!Инструменты/asr_models/**/LICENSE
+!Инструменты/asr_models/**/MODEL_INFO.txt
+
+# Keep source-folder placeholders tracked; ignore the actual game data above.
+!Исходники/Оригинальная_игра/README.md
+!Исходники/Оригинальная_игра/.gitkeep
+!Исходники/Донор_локализации/README.md
+!Исходники/Донор_локализации/.gitkeep
+!Исходники/Дополнительные_источники/README.md
+!Исходники/Дополнительные_источники/.gitkeep

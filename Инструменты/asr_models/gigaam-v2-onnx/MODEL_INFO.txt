@@ -1,0 +1,10 @@
+Model: GigaAM v2 CTC, ONNX INT8
+File: v2_ctc.int8.onnx
+Size: 236457697 bytes
+SHA-256: 0f7dde6decff0160974e8783621e8ad7cf061d6ccdea8d01489767c13ab651ba
+Repository: https://huggingface.co/istupakov/gigaam-v2-onnx
+Revision: 272ca4b
+License: MIT (see LICENSE)
+Runtime: onnx-asr 0.12.0, bundled separately under Инструменты/external/asr_runtime/gigaam_site312
+Language: Russian
+Variant: CTC int8. RNN-T weights are not included.
